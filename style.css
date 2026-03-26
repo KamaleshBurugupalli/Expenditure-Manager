@@ -1,0 +1,69 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+h1 {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+
+.box {
+    background-color: white;
+    margin: 20px auto;
+    padding: 15px;
+    width: 300px;
+    border: 1px solid #ccc;
+}
+
+input {
+    padding: 5px;
+    margin: 5px;
+    width: 80%;
+}
+
+button {
+    padding: 5px 10px;
+    margin: 5px;
+    background-color: #333;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+.budget {
+    color: green;
+    font-weight: bold;
+}
+
+.expense {
+    color: red;
+    font-weight: bold;
+}
+
+.balance {
+    color: blue;
+    font-weight: bold;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin: 5px;
+    padding: 5px;
+    border-bottom: 1px solid #ccc;
+}
+
+.delete-btn {
+    margin-left: 10px;
+    color: red;
+    cursor: pointer;
+}
